@@ -1,5 +1,5 @@
 
-# [Past lifr]
+# [Past life]
 
 A text based horror game for the Windows console, written in C++.
 
